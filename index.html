@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Poker Academy</title>
+<meta name="description" content="Curso completo de Texas Hold'em No-Limit com ênfase em torneios: matemática, GTO, ICM, simuladores e avaliações.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231d5f49'/%3E%3Ctext x='16' y='24' font-size='22' text-anchor='middle' fill='%23f0d6a3'%3E%E2%99%A0%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="vendor/katex/katex.min.css">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<div id="ov"></div>
+<aside id="side" aria-label="Navegação do curso">
+  <div style="display:flex;align-items:center"><a class="brand" href="#/" style="flex:1"><span class="mk" aria-hidden="true">♠</span><span><b>Poker Academy</b><small>No-Limit Hold’em e MTT</small></span></a>
+  <button class="ib" id="hideB" type="button" aria-label="Recolher menu" style="margin-right:12px">‹</button></div>
+  <nav aria-label="Módulos e páginas"></nav>
+</aside>
+<header id="top">
+  <button class="ib" id="menuB" type="button" aria-label="Abrir menu">☰</button>
+  <div class="crumb"></div>
+  <div class="pg bar"><i style="width:0"></i></div>
+  <button class="btn sm" id="srchB" type="button">Buscar</button>
+</header>
+<main id="conteudo"><noscript>Esta plataforma precisa de JavaScript para funcionar.</noscript></main>
+<div class="res" role="dialog" aria-modal="true" aria-label="Busca"><div><input type="search" placeholder="Buscar no curso, ferramentas e glossário" aria-label="Buscar"><ul></ul></div></div>
+<!-- bibliotecas locais -->
+<script src="vendor/katex/katex.min.js"></script>
+<script src="vendor/chartjs/chart.umd.min.js"></script>
+<!-- motor matemático -->
+<script src="js/data/eq169.js"></script>
+<script src="js/engine/cards.js"></script>
+<script src="js/engine/math.js"></script>
+<script src="js/engine/equity.js"></script>
+<script src="js/engine/icm.js"></script>
+<script src="js/engine/pushfold.js"></script>
+<script src="js/engine/river.js"></script>
+<script src="js/engine/tourney.js"></script>
+<script src="js/data/ranges.js"></script>
+<!-- interface -->
+<script src="js/ui/core.js"></script>
+<script src="js/ui/store.js"></script>
+<script src="js/ui/quiz.js"></script>
+<script src="js/app.js"></script>
+<!-- ferramentas -->
+<script src="js/tools/calculadoras.js"></script>
+<script src="js/tools/simuladores.js"></script>
+<script src="js/tools/mesa.js"></script>
+<script src="js/tools/graficos.js"></script>
+<!-- conteúdo -->
+<script src="js/content/00-biblioteca.js"></script>
+<script src="js/content/01-fundamentos.js"></script>
+<script src="js/content/02-matematica-a.js"></script>
+<script src="js/content/02-matematica-b.js"></script>
+<script src="js/content/03-torneios-posicoes.js"></script>
+<script src="js/content/05-preflop.js"></script>
+<script src="js/content/06-posflop.js"></script>
+<script src="js/content/07-ranges.js"></script>
+<script src="js/content/08-stacks.js"></script>
+<script src="js/content/09-gto.js"></script>
+<script src="js/content/10-icm.js"></script>
+<script src="js/content/11-fases.js"></script>
+<script src="js/content/12-exploit-hud.js"></script>
+<script src="js/content/14-analise-mental-banca.js"></script>
+<script src="js/content/20-maos.js"></script>
+<script src="js/content/21-glossario.js"></script>
+<script src="tests/casos.js"></script>
+<script>PA.boot();</script>
+</body>
+</html>
