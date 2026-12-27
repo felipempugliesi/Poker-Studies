@@ -142,9 +142,17 @@
     for (let i = 0; i < 169; i++) if (range[i] > 0) for (const [a, b] of combosOf[i]) if (!d.has(a) && !d.has(b)) out.push([a, b, range[i]]);
     return out;
   }
+  /* Lista de combos a partir de texto que mistura classes (AQs, 77+) e combos específicos (AhTh, 9s7s:0.5) */
+  function comboList(str, dead) {
+    const d = new Set(dead || []), spec = [], rest = [];
+    for (const t of String(str || '').split(/[,;\s]+/)) { const m = t.match(/^([2-9TJQKA][shdc])([2-9TJQKA][shdc])(?::([\d.]+))?$/); if (m) spec.push([parseCard(m[1]), parseCard(m[2]), m[3] ? +m[3] : 1]); else if (t) rest.push(t); }
+    const L = expand(parseRange(rest.join(',')), dead), key = h => Math.max(h[0], h[1]) * 52 + Math.min(h[0], h[1]), have = new Set(L.map(key));
+    for (const h of spec) if (!d.has(h[0]) && !d.has(h[1]) && !have.has(key(h))) { have.add(key(h)); L.push(h); }
+    return L;
+  }
   function deck(dead) { const d = new Set(dead || []), o = []; for (let i = 0; i < 52; i++) if (!d.has(i)) o.push(i); return o; }
   function shuffle(a, rnd) { rnd = rnd || Math.random; for (let i = a.length - 1; i > 0; i--) { const j = rnd() * (i + 1) | 0; const t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
 
-  PA.cards = { RANKS, SUITS, RD, CAT, parseCard, parseCards, cardStr, evalCards, evalMask, category, describe, classes, classIdx, classCombos, combosOf, allCombos, classOf, parseRange, rangeCombos, rangePct, rangeStr, topRange, setOrder, expand, deck, shuffle };
+  PA.cards = { RANKS, SUITS, RD, CAT, parseCard, parseCards, cardStr, evalCards, evalMask, category, describe, classes, classIdx, classCombos, combosOf, allCombos, classOf, parseRange, rangeCombos, rangePct, rangeStr, topRange, setOrder, expand, comboList, deck, shuffle };
   if (typeof module !== 'undefined') module.exports = PA;
 })(typeof globalThis !== 'undefined' ? globalThis : this);

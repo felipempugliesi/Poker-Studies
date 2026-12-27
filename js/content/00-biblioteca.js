@@ -59,7 +59,7 @@ Ao recalcular os materiais do repositório, encontramos pontos em que o número 
 | Guia Ninja Grind, faixas por posição | UTG “10–12%” com 77+, AJs+, AQo+, KQs | A lista soma **6,6%**. O mesmo ocorre em CO (20,1%, não 25–30%) e BTN (28,5%, não 35–45%) |
 | MIT 2015, aula 3, exemplo K♦T♥ | “\$100 de \$575, cerca de 1%” | É **17,4%**; a conclusão (caro demais para 10%) continua certa |
 | MIT 2015, aula 3, exemplo de EV | Aposta de 60 com perda de 30 na conta | Com call de 60 e 25% de equity, $EV=0{,}25\cdot160-0{,}75\cdot60=-5$ |
-| MIT 2015, aula 3, semi-blefe do TT resumido | Pote de 625 no resumo de fórmulas | O exemplo usa pote de 375; o resultado 218,75 é o correto |
+| MIT 2015, aula 3, resumo das fórmulas de blefe | Blefe de 250 em pote de 625 | O exemplo usa pote de 375; o resultado 218,75 é o correto |
 | MIT 2015, aula 8, slide “Call = S/(1+S)” | \$1.080.000 em \$720.000: call = 1,5/(1+1,5) = 40% | O número 40% está certo, mas a fórmula é $1/(1+S)=1/2{,}5$, como nos demais slides |
 
 Também tratamos como **datadas** algumas recomendações de 2004–2016, como dar c-bet de 2/3 do pote sempre que se abriu, nunca limpar no small blind e evitar overbets. Os capítulos explicam por que a prática mudou.

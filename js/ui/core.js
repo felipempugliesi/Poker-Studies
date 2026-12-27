@@ -96,7 +96,7 @@
   /* ---------- ferramentas ---------- */
   PA.mountTool = (el, id, args) => {
     const t = PA.tools[id]; if (!t) throw new Error('ferramenta inexistente');
-    const body = h('div.tbd'), box = h('section.tool', { 'aria-label': t.name }, h('div.th', h('h3', t.name), h('span.tag', { cls: t.est ? 'y' : 'g' }, t.est || 'cálculo exato'), location.hash !== '#/t/' + id && h('a.btn.sm', { href: '#/t/' + id }, 'Abrir ferramenta')), body);
+    const body = h('div.tbd'), box = h('section.tool', { 'aria-label': t.name }, h('div.th', location.hash === '#/t/' + id ? h('span', { style: 'flex:1' }) : h('h3', t.name), h('span.tag', { cls: t.est ? 'y' : 'g' }, t.est || 'cálculo exato'), location.hash !== '#/t/' + id && h('a.btn.sm', { href: '#/t/' + id }, 'Abrir ferramenta')), body);
     el.replaceChildren(box); t.render(body, args || {});
   };
   const num = v => { let s = String(v).trim().replace(/\s|%/g, '').replace('−', '-'); if (s.includes(',')) s = s.replace(/\./g, '').replace(',', '.'); else if (/^-?[1-9]\d{0,2}(\.\d{3})+$/.test(s)) s = s.replace(/\./g, ''); return /^-?\d*\.?\d+$|^-?\d+\.$/.test(s) ? parseFloat(s) : NaN; };
